@@ -1,7 +1,7 @@
 {
-  "name": "My Budget V10.1",
+  "name": "My Budget V11",
   "short_name": "My Budget",
-  "description": "Budget, calendar, and weekly work timesheets",
+  "description": "Three-account budget and weekly work timesheets",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
